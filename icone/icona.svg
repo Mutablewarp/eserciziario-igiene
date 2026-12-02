@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>Eserciziario</title>
+  <rect width="512" height="512" rx="116" fill="#0A736E"/>
+  <path d="M206 92h100a14 14 0 0 1 14 14v100h100a14 14 0 0 1 14 14v72a14 14 0 0 1-14 14H320v100a14 14 0 0 1-14 14H206a14 14 0 0 1-14-14V306H92a14 14 0 0 1-14-14v-72a14 14 0 0 1 14-14h100V106a14 14 0 0 1 14-14z" fill="#FFFDF9"/>
+  <path d="M184 262l50 50 98-104" fill="none" stroke="#1C1A17" stroke-width="42" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

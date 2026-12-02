@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Eserciziario · Igiene, Medicina del Lavoro e Statistica</title>
+  <meta name="description" content="Eserciziario interattivo per lo scritto del corso integrato di Igiene, Medicina del Lavoro e Statistica medica: esercizi con spiegazioni, simulazioni ed esame a tempo.">
+  <meta name="theme-color" content="#F4F1EA" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#151412" media="(prefers-color-scheme: dark)">
+  <meta name="color-scheme" content="light dark">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Eserciziario">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="referrer" content="no-referrer">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icone/icona.svg" type="image/svg+xml">
+  <link rel="icon" href="icone/icona-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="icone/apple-touch-icon.png">
+  <script>
+    /* Applica il tema salvato prima del primo disegno, per evitare lampi. */
+    (function () {
+      try {
+        var s = JSON.parse(localStorage.getItem('eserciziario-v1') || '{}');
+        if (s && (s.tema === 'chiaro' || s.tema === 'scuro')) document.documentElement.setAttribute('data-tema', s.tema);
+      } catch (e) { /* salvataggio non disponibile: si segue il sistema */ }
+    })();
+  </script>
+  <link rel="stylesheet" href="css/app.css">
+  <script type="module" src="js/app.js"></script>
+</head>
+<body>
+  <a class="salta" href="#contenuto" data-salta>Vai al contenuto</a>
+
+  <header class="testata">
+    <div class="testata-dentro">
+      <a class="marchio" href="#/home">
+        <svg viewBox="0 0 512 512" aria-hidden="true"><rect width="512" height="512" rx="116" fill="#0A736E"/><path d="M206 92h100a14 14 0 0 1 14 14v100h100a14 14 0 0 1 14 14v72a14 14 0 0 1-14 14H320v100a14 14 0 0 1-14 14H206a14 14 0 0 1-14-14V306H92a14 14 0 0 1-14-14v-72a14 14 0 0 1 14-14h100V106a14 14 0 0 1 14-14z" fill="#FFFDF9"/><path d="M184 262l50 50 98-104" fill="none" stroke="#1C1A17" stroke-width="42" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span class="marchio-testo">
+          <span class="marchio-nome">Eserciziario</span>
+          <span class="marchio-sotto">Igiene · Med. Lavoro · Statistica</span>
+        </span>
+      </a>
+      <nav class="nav-alta" aria-label="Sezioni">
+        <a href="#/home" data-rotta="home">Home</a>
+        <a href="#/esercizio" data-rotta="esercizio">Esercizio</a>
+        <a href="#/simulazione" data-rotta="simulazione">Simulazione</a>
+        <a href="#/esame" data-rotta="esame">Esame</a>
+        <a href="#/orale" data-rotta="orale">Orale</a>
+        <a href="#/elenco" data-rotta="elenco">Elenco</a>
+        <a href="#/progressi" data-rotta="progressi">Progressi</a>
+        <a href="#/info" data-rotta="info">Info</a>
+      </nav>
+      <span id="debug-badge" class="debug-etichetta" hidden>DEBUG</span>
+      <button type="button" class="bottone-icona" id="cambia-tema" aria-label="Passa al tema scuro">
+        <svg class="icona-luna" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="contenuto" tabindex="-1">
+    <div id="vista" class="pagina">
+      <div class="caricamento" role="status">Carico le domande…</div>
+    </div>
+  </main>
+
+  <nav class="nav-bassa" aria-label="Sezioni">
+    <a href="#/home" data-rotta="home">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M10 21v-6h4v6"/></svg>
+      <span>Home</span>
+    </a>
+    <a href="#/esercizio" data-rotta="esercizio">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13.5 6.5l4 4"/></svg>
+      <span>Esercizio</span>
+    </a>
+    <a href="#/elenco" data-rotta="elenco">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11"/><path d="M4 6h.01M4 12h.01M4 18h.01"/></svg>
+      <span>Elenco</span>
+    </a>
+    <a href="#/progressi" data-rotta="progressi">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>
+      <span>Progressi</span>
+    </a>
+    <a href="#/info" data-rotta="info">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.01"/></svg>
+      <span>Info</span>
+    </a>
+  </nav>
+
+  <div id="annunci" class="sr" aria-live="polite" aria-atomic="true"></div>
+  <div id="annunci-urgenti" class="sr" aria-live="assertive" aria-atomic="true"></div>
+  <div id="avvisi" class="zona-avvisi"></div>
+
+  <dialog id="dialogo" class="dialogo" aria-labelledby="dialogo-titolo" aria-describedby="dialogo-testo">
+    <form method="dialog">
+      <div class="dialogo-corpo">
+        <h2 id="dialogo-titolo">Conferma</h2>
+        <p id="dialogo-testo"></p>
+      </div>
+      <div class="dialogo-azioni">
+        <button type="submit" value="no" class="bottone" id="dialogo-no">Annulla</button>
+        <button type="submit" value="si" class="bottone primario" id="dialogo-si">Conferma</button>
+      </div>
+    </form>
+  </dialog>
+
+  <noscript>
+    <div class="pagina"><p class="carta">Per usare l'eserciziario serve JavaScript attivo nel browser.</p></div>
+  </noscript>
+</body>
+</html>

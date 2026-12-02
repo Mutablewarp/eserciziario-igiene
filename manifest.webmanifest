@@ -1,0 +1,20 @@
+{
+  "name": "Eserciziario · Igiene, Medicina del Lavoro e Statistica",
+  "short_name": "Eserciziario",
+  "description": "Esercizi, simulazioni, esame a tempo e orale per il corso integrato di Igiene, Medicina del Lavoro e Statistica medica.",
+  "lang": "it",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#F4F1EA",
+  "theme_color": "#F4F1EA",
+  "categories": ["education", "medical"],
+  "icons": [
+    { "src": "icone/icona.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "icone/icona-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icone/icona-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icone/icona-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
