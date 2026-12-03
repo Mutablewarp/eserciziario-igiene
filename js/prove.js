@@ -246,7 +246,7 @@ export function vistaImpostaSimulazione() {
     <h1 class="titolo-pagina">Simulazione</h1>
     <p class="sottotitolo">Allenati in condizioni simili all'esame, ma con qualche aiuto: puoi mettere in pausa, cambiare risposta e segnare le domande da rivedere. La correzione arriva alla consegna.</p>
     ${banner}
-    <form class="carta" id="form-sim">
+    <form class="form-prova" id="form-sim">
       <fieldset>
         <legend class="etichetta">Formato</legend>
         <div class="formati">

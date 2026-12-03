@@ -1,6 +1,6 @@
 // Service worker: rende il sito utilizzabile offline.
 // Quando pubblichi una nuova versione del sito, cambia VERSIONE: i vecchi file in cache vengono eliminati.
-const VERSIONE = 'eserciziario-2026-12-03a';
+const VERSIONE = 'eserciziario-2026-12-03b';
 
 const FILE = [
   './',

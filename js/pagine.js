@@ -68,33 +68,28 @@ export function vistaHome() {
 
   const html = `
     <section class="intro">
-      <p class="etichetta">Scritto · 30 domande in 30 minuti · soglia 18</p>
       <h1>Eserciziario</h1>
-      <p>Igiene, Medicina del Lavoro e Statistica medica.</p>
+      <p>Igiene, Medicina del Lavoro e Statistica medica. Lo scritto: 30 domande in 30 minuti, si passa con 18.</p>
     </section>
     ${bannerProve()}
     ${sessioneAperta ? `<p class="piccolo" style="margin:-4px 0 14px"><a href="#/esercizio/domanda">Riprendi la sessione di esercizio in corso</a></p>` : ''}
     <nav class="modi" aria-label="Modalità">
       <a class="modo modo-esercizio" href="#/esercizio">
-        <span class="numero" aria-hidden="true">01</span>
         <h2>Esercizio</h2>
         <p>Una domanda alla volta, con la spiegazione subito dopo la risposta.</p>
         <span class="freccia" aria-hidden="true">${icona('avanti')}</span>
       </a>
       <a class="modo modo-simulazione" href="#/simulazione">
-        <span class="numero" aria-hidden="true">02</span>
         <h2>Simulazione</h2>
         <p>30 domande in 30 minuti, con pausa e correzione completa alla fine.</p>
         <span class="freccia" aria-hidden="true">${icona('avanti')}</span>
       </a>
       <a class="modo modo-esame" href="#/esame">
-        <span class="numero" aria-hidden="true">03</span>
         <h2>Esame</h2>
         <p>Come lo scritto vero: tempo che non si ferma, niente aiuti, «Invia» in fondo.</p>
         <span class="freccia" aria-hidden="true">${icona('avanti')}</span>
       </a>
       <a class="modo modo-orale" href="#/orale">
-        <span class="numero" aria-hidden="true">04</span>
         <h2>Orale</h2>
         <p>Domande aperte: rispondi a voce o per iscritto e controlla i punti chiave.</p>
         <span class="freccia" aria-hidden="true">${icona('avanti')}</span>
